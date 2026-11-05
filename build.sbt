@@ -3,7 +3,7 @@ import java.util.zip.ZipFile
 import scala.io.Source
 
 // sbt 2 applies bare settings to every subproject, including the root.
-version := "1.1.0"
+version := "1.1.1"
 organization := "com.anjunar"
 organizationName := "Anjunar"
 organizationHomepage := Some(url("https://github.com/anjunar"))
@@ -66,8 +66,8 @@ lazy val i18nHibernate = (project in file("modules/i18n-hibernate"))
     libraryDependencies ++= Seq(
       "org.hibernate.orm" % "hibernate-core" % hibernateVersion,
       "io.zonky.test" % "embedded-postgres" % "2.2.2" % Test,
-      "com.anjunar.hibernateddl" %% "schema-hibernate" % "1.2.0",
-      "com.anjunar.hibernateddl" %% "schema-integration" % "1.2.0"
+      "com.anjunar.hibernateddl" %% "schema-hibernate" % "1.2.1",
+      "com.anjunar.hibernateddl" %% "schema-integration" % "1.2.1"
     ),
     Test / fork := true,
     Test / parallelExecution := false,

@@ -1,6 +1,6 @@
-# Hibernate I18n 1.1.0 runtime
+# Hibernate I18n 1.1.1 runtime
 
-The coordinate is `com.anjunar:hibernate-i18n:1.1.0`, without a Scala
+The coordinate is `com.anjunar:hibernate-i18n:1.1.1`, without a Scala
 suffix. Use the same runtime for application and production bootstrap; a separate
 Development artifact is no longer needed. The supported ORM version is
 Hibernate 7.4.10.Final, with PostgreSQL and JDK 17 or newer.
@@ -19,7 +19,7 @@ When Hibernate DDL Manager owns the schema, set `hibernate.hbm2ddl.auto=none`.
 Give the concrete localized entity and every translated member stable eight-digit
 `@SchemaId` values. Call `HibernateSchemaMigration.migrate(metadata, dataSource)`
 after metadata build and before SessionFactory creation. The runtime provides the
-generated rows' schema IDs and brings schema-integration 1.2.0 transitively.
+generated rows' schema IDs and brings schema-integration 1.2.1 transitively.
 
 `HibernateI18n.openSession` registers every mapped `@Localized` entity before opening
 the first localized Session. Identifiers, field/getter access and conversion functions

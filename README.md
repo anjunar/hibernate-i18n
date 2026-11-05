@@ -6,7 +6,7 @@ Session.
 
 | Version | Platform | Scala | Hibernate | License |
 | --- | --- | --- | --- | --- |
-| 1.1.0 | JVM / Java 17+ | 3.9 | 7.4.10.Final | MIT |
+| 1.1.1 | JVM / Java 17+ | 3.9 | 7.4.10.Final | MIT |
 
 Documentation: [English](https://docs.anjunar.com/en/hibernate-i18n) · [Deutsch](https://docs.anjunar.com/de/hibernate-i18n)
 Website: [English](https://anjunar.com/en/hibernate-i18n) · [Deutsch](https://anjunar.com/de/hibernate-i18n)
@@ -18,19 +18,19 @@ The runtime discovers the entity ID, translated properties, property access and 
 metadata. No field lists, reader/writer functions or separate codecs need to be registered.
 
 One runtime artifact, without a Scala suffix. It brings `hibernate-i18n-core`, Hibernate ORM 7.4.10.Final and
-[Hibernate DDL Manager](https://github.com/anjunar/hibernate-ddl-manager) `schema-integration` 1.2.0 transitively.
+[Hibernate DDL Manager](https://github.com/anjunar/hibernate-ddl-manager) `schema-integration` 1.2.1 transitively.
 The application provides a PostgreSQL DataSource and JDBC driver. The runtime is built with Scala 3.9 for Java 17
 or newer; the public `@Localized` and `@Translation` annotations are Java.
 
 ```scala
-libraryDependencies += "com.anjunar" % "hibernate-i18n" % "1.1.0"
+libraryDependencies += "com.anjunar" % "hibernate-i18n" % "1.1.1"
 ```
 
 ```xml
 <dependency>
   <groupId>com.anjunar</groupId>
   <artifactId>hibernate-i18n</artifactId>
-  <version>1.1.0</version>
+  <version>1.1.1</version>
 </dependency>
 ```
 
@@ -172,7 +172,7 @@ Start with the entity mapping and bootstrap, then follow the Session, editor and
 
 ## Limits
 
-Version 1.1.0 supports Hibernate ORM 7.4.10.Final and PostgreSQL. The mapping and lifecycle constraints are part
+Version 1.1.1 supports Hibernate ORM 7.4.10.Final and PostgreSQL. The mapping and lifecycle constraints are part
 of its runtime contract.
 
 - **Mapping:** one UUID ID, String database values and consistent field or JavaBean getter access. Converted
@@ -233,13 +233,13 @@ embedded PostgreSQL and JDK 25 with PostgreSQL 18. The independent
 
 ### Releasing
 
-DDL Manager 1.2.0 must be available on Maven Central before this runtime is released.
+DDL Manager 1.2.1 must be available on Maven Central before this runtime is released.
 Run `check` and the independent consumer before signing and publishing.
 
 ```powershell
 .\scripts\set-version.ps1 -Check
 .\scripts\runtime-smoke.ps1
-.\scripts\publish-central.ps1 -Version 1.1.0
+.\scripts\publish-central.ps1 -Version 1.1.1
 ```
 
 The release scripts sign both artifacts with GPG and upload them to the Central
